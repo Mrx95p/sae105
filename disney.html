@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Disneyland Paris - VPTours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header style="position: relative; padding: 10px 20px; height: 120px;">
+    <div style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%);">
+        <img src="logo.png" alt="Logo VPTours" style="height: 100px;">
+    </div>
+
+    <nav style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; gap: 40px; font-size: 20px;">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#sites">Nos sites</a>
+        <a href="index.html#recap">Récapitulatif</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- TITRE -->
+<section class="site-header">
+    <h1>Disneyland Paris</h1>
+    <p>Le parc d’attractions le plus visité d’Europe</p>
+</section>
+
+<!-- PRÉSENTATION (AVANT IMAGE) -->
+<section class="site-presentation">
+    <h2>Présentation</h2>
+    <p>
+        Disneyland Paris est situé à Marne-la-Vallée, à l’est de Paris, dans la région Île-de-France.
+        Depuis son ouverture en 1992, il est devenu l’un des parcs à thème les plus célèbres d’Europe.
+        Chaque année, environ 15 millions de visiteurs viennent profiter de ses attractions,
+        de ses spectacles et de son univers féerique.
+    </p>
+</section>
+
+<!-- IMAGE + INFOS -->
+<section class="site-content">
+
+    <!-- IMAGE À GAUCHE -->
+    <div class="site-image">
+        <img src="disney.jpg" alt="Disneyland Paris">
+    </div>
+
+    <!-- INFOS À DROITE -->
+    <div class="site-infos">
+        <h2>Informations pratiques</h2>
+
+        <ul>
+            <li><strong>Pays :</strong> France</li>
+            <li><strong>Localisation :</strong> Marne-la-Vallée</li>
+            <li><strong>Année d’ouverture :</strong> 1992</li>
+            <li><strong>Visiteurs annuels :</strong> ≈ 15 millions</li>
+            <li><strong>Durée conseillée :</strong> 1 à 2 jours</li>
+            <li><strong>Public :</strong> Familles, couples, enfants</li>
+            <li><strong>Période idéale :</strong> Avril à septembre</li>
+            <li><strong>Budget moyen :</strong> 60 € à 120 € / jour</li>
+            <li><strong>Accès :</strong> RER A, TGV, Eurostar, navettes</li>
+        </ul>
+
+        <a href="https://www.disneylandparis.com/fr-fr" class="btn-acces">Accéder au site</a> <br/>
+        <a href="index.html" class="btn-accueil">Retour à l'accueil</a>
+    </div>
+
+</section>
+
+<!-- NOUVELLE SECTION : ACTIVITÉS À PROXIMITÉ -->
+<section id="sites" style="padding: 40px 20px;">
+    <h2 style="text-align: center; font-size: 32px; color: var(--primary); margin-bottom: 40px;">
+        Activités
+    </h2>
+
+    <div class="cards-container" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="cinema.jpg" alt="cinema" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">CINEMA GAUMONT</h3>
+                    <p>
+                         Le cinéma Gaumont Disney Village est un complexe moderne entièrement dédié à l’expérience cinématographique. Il se distingue par ses nombreuses salles de projection dotées d’équipements de pointe, garantissant une qualité d’image et de son optimale. Conçu pour le confort du public, il propose des fauteuils spacieux et des espaces d’accueil fonctionnels. Sa programmation est variée et s’adresse à tous les publics, avec des films grand public, des productions familiales et les grandes nouveautés du moment. Le cinéma se veut également un lieu de loisirs dynamique, offrant une atmosphère conviviale et immersive autour du cinéma.
+
+                    </p>
+                </div>
+            </div>
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="attraction.jpg" alt="attraction" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">ATTRACTIONS</h3>
+                    <p>
+						Les attractions Disney offrent des expériences immersives mêlant sensations, imagination et narration. Conçues pour tous les âges, elles plongent les visiteurs dans des univers variés inspirés des grands classiques et des créations originales. Chaque attraction se distingue par un soin particulier apporté aux décors, aux effets spéciaux et à la mise en scène, afin de créer des moments uniques et mémorables. Qu’il s’agisse d’aventures douces, de parcours interactifs ou d’attractions à sensations, elles favorisent le divertissement, l’évasion et le partage en famille ou entre amis.
+                    </p>
+                </div>
+            </div>
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="disneyVillage.jpg" alt="Disney Village" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">DISNEY VILLAGE</h3>
+                    <p>
+						La zone Disney Village est un espace animé dédié aux loisirs et au divertissement. Elle rassemble une grande variété de boutiques, de restaurants et de lieux de sortie, offrant une ambiance dynamique et conviviale. Pensée comme un lieu de promenade et de détente, elle permet de prolonger l’expérience de divertissement grâce à une atmosphère festive et accessible à tous. Les décors soignés, l’animation permanente et la diversité des activités proposées en font un espace vivant, apprécié aussi bien pour se retrouver que pour se divertir.
+                    </p>
+                </div>
+            </div>
+
+    </div>
+</section>
+
+<footer style="margin-top: 60px; padding: 20px; background-color: #e8f3ff; text-align: center; font-size: 16px; color: #333;">
+    <p>© 2025 — VPTours — <a href="mention.html" style="color: #0077cc; text-decoration: none;">Mentions légales</a></p>
+</footer>
+
+</body>
+</html>
+

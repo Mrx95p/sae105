@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mont Fuji - VPTours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header style="position: relative; padding: 10px 20px; height: 120px;">
+    <div style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%);">
+        <img src="logo.png" alt="Logo VPTours" style="height: 100px;">
+    </div>
+
+    <nav style="
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        display: flex;
+        gap: 40px;
+        font-size: 20px;
+    ">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#sites">Nos sites</a>
+        <a href="index.html#recap">Récapitulatif</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="site-header">
+    <h1>Mont Fuji</h1>
+    <p>Volcan sacré et symbole emblématique du Japon</p>
+</section>
+
+<section class="site-presentation">
+    <h2>Présentation</h2>
+    <p>
+        Le Mont Fuji est le plus haut sommet du Japon avec ses 3 776 mètres d’altitude.
+        Situé sur l’île de Honshu, il est un symbole spirituel et culturel majeur.
+        Classé au patrimoine mondial de l’UNESCO, il attire chaque année des millions
+        de visiteurs venus admirer sa silhouette parfaite.
+    </p>
+</section>
+
+<section class="site-content">
+
+    <div class="site-image">
+        <img src="montfuji.png" alt="Mont Fuji">
+    </div>
+
+    <div class="site-infos">
+        <h2>Informations pratiques</h2>
+        <ul>
+            <li><strong>Pays :</strong> Japon</li>
+            <li><strong>Altitude :</strong> 3 776 m</li>
+            <li><strong>Type :</strong> Volcan</li>
+            <li><strong>Classement :</strong> Patrimoine mondial UNESCO</li>
+            <li><strong>Visiteurs annuels :</strong> ≈ 5 millions</li>
+            <li><strong>Saison d’ascension :</strong> Juillet à septembre</li>
+            <li><strong>Durée de visite :</strong> 1 journée</li>
+            <li><strong>Accès :</strong> Train ou bus depuis Tokyo</li>
+        </ul>
+
+        <a href="https://www.kanpai.fr/mont-fuji" class="btn-acces">Accéder au site</a><br/>
+		<a href="index.html" class="btn-accueil">Retour à l'accueil</a>
+    </div>
+
+</section>
+
+<!-- NOUVELLE SECTION : ACTIVITÉS À PROXIMITÉ -->
+<section id="sites" style="padding: 40px 20px;">
+    <h2 style="text-align: center; font-size: 32px; color: var(--primary); margin-bottom: 40px;">
+        Activités
+    </h2>
+
+    <div class="cards-container" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="randonnée.jpg" alt="randonnée" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">RANDONNEE</h3>
+                    <p>
+						L’ascension et les randonnées autour du Mont Fuji offrent une expérience unique au cœur de la nature japonaise. Les sentiers variés permettent à chacun, du débutant au randonneur expérimenté, de découvrir les paysages volcaniques, les forêts et les panoramas spectaculaires sur la région environnante. Gravir le sommet est un défi sportif, récompensé par une vue impressionnante sur les montagnes et les vallées. Ces activités combinent aventure, effort physique et émerveillement devant la beauté emblématique du Mont Fuji.                    </p>
+                </div>
+            </div>
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="lac.jpg" alt="lac" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">LAC KAWAGUCHI</h3>
+                    <p>
+						Le lac Kawaguchi est un lieu privilégié pour admirer le Mont Fuji depuis l’eau. Les visiteurs peuvent profiter de promenades en bateau ou de croisières, qui offrent des perspectives magnifiques sur le sommet et ses reflets dans le lac. Les rives proposent également des sentiers pour se balader, des cafés et des espaces pour se détendre tout en contemplant le paysage. C’est une activité paisible qui mêle nature, photographie et détente.                </div>
+            </div>
+			<div class="card" style="
+                width:300px;
+                height:860px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="fujigoko.png" alt="fujigoko" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">FUJIGOKO ET LES 5 LACS </h3>
+                    <p>
+						Le parc des Cinq Lacs, situé autour de la région du Mont Fuji, regroupe plusieurs lacs, jardins et points de vue pittoresques. Il offre de nombreuses possibilités pour la randonnée, le vélo ou simplement la promenade et l’observation de la nature. Les paysages variés permettent d’admirer le Mont Fuji sous différents angles, notamment lors des saisons de floraison ou en automne avec les couleurs changeantes des feuilles. Ce lieu combine loisirs en plein air, détente et immersion dans un environnement naturel exceptionnel.                </div>
+            </div>
+
+    </div>
+</section>
+
+<footer style="margin-top: 60px; padding: 20px; background-color: #e8f3ff; text-align: center; font-size: 16px; color: #333;">
+    <p>© 2025 — VPTours — <a href="mention.html" style="color: #0077cc; text-decoration: none;">Mentions légales</a></p>
+</footer>
+
+</body>
+</html>

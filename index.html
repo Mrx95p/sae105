@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP_HTML_CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header style="position: relative; padding: 10px 20px; height: 120px;">
+    <div style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%);">
+        <img src="logo.png" alt="Logo VPTours" style="height: 100px;">
+    </div>
+    <nav style="
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		gap: 40px;
+		font-size: 20px;
+	">
+		<a href="index.html">Accueil</a>
+		<a href="index.html#sites">Nos sites</a>
+		<a href="index.html#recap">Récapitulatif</a>
+		<a href="index.html#contact">Contact</a>
+	</nav>
+</header>
+
+<section style="padding: 40px 20px; text-align: center; font-size: 22px;">
+    <h2>Introduction</h2>
+    <p style="max-width: 800px; margin: 0 auto; line-height: 1.6;">
+        L’agence <strong>VPTours</strong> a pour ambition d’offrir à ses clients une sélection
+        des trois plus remarquables sites touristiques à travers le monde, pour leur garantir
+        une expérience de voyage inoubliable.
+    </p>
+</section>
+
+	<!-- SITES TOURITSTIQUES -->
+
+<section id="sites" style="padding: 40px 20px;">
+    <h2 style="text-align: center; font-size: 32px; color: var(--primary); margin-bottom: 40px;">
+        Nos trois sites touristiques
+    </h2>
+
+    <div class="cards-container" style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+
+        <!-- DISNEY -->
+        <a href="disney.html" style="text-decoration:none; color:inherit;">
+            <div class="card" style="
+                width:300px;
+                height:800px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="disney.jpg" alt="Disneyland Paris" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">Disneyland Paris</h3>
+                    <p style="font-weight:bold;">France</p>
+                    <p>
+                        Disneyland Paris est situé à Marne-la-Vallée, à l’est de Paris, dans la région Île-de-France. Le parc est très facile d’accès grâce au RER A, aux navettes depuis Paris, ainsi qu’à la gare TGV/Eurostar directement intégrée au site. Depuis son ouverture en 1992, il est devenu l’un des parcs à thème les plus célèbres d’Europe et attire des visiteurs du monde entier. Chaque année, environ 15 millions de personnes viennent profiter de ses attractions, de ses spectacles et de l’univers féerique de son château emblématique, offrant une expérience visuelle et immersive unique.
+                    </p>
+                </div>
+            </div>
+        </a>
+
+        <!-- STATUE -->
+        <a href="statue.html" style="text-decoration:none; color:inherit;">
+            <div class="card" style="
+                width:300px;
+                height:800px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="statutdelaliberté.jpg" alt="Statue de la Liberté" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">Statue de la Liberté</h3>
+                    <p style="font-weight:bold;">États-Unis</p>
+                    <p>
+                        La Statue de la Liberté se trouve sur Liberty Island, dans la baie de New York, à l’entrée du port. Accessible facilement en ferry depuis Manhattan ou le New Jersey, elle accueille chaque année environ 4 à 5 millions de visiteurs. Inaugurée en 1886 et offerte par la France, elle est devenue un symbole universel de liberté et d’espoir. Son impressionnante structure en cuivre de plus de 90 mètres offre des vues spectaculaires sur Manhattan et demeure l’un des monuments les plus photographiés et reconnus dans le monde.
+                    </p>
+                </div>
+            </div>
+        </a>
+
+        <!-- FUJI -->
+        <a href="fuji.html" style="text-decoration:none; color:inherit;">
+            <div class="card" style="
+                width:300px;
+                height:800px;
+                background:white;
+                border-radius:10px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                padding-bottom:20px;
+                overflow:hidden;
+            ">
+                <img src="montfuji.png" alt="Mont Fuji" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+                <div style="padding:15px;">
+                    <h3 style="color: var(--primary);">Mont Fuji</h3>
+                    <p style="font-weight:bold;">Japon</p>
+                    <p>
+                        Le Mont Fuji, situé sur l’île de Honshu à environ 100 km au sud-ouest de Tokyo, est un volcan sacré et un symbole emblématique du Japon. Il est facilement accessible en train ou en bus depuis Tokyo, et ses sentiers d’ascension sont ouverts aux randonneurs pendant l’été. Classé au patrimoine mondial de l’UNESCO depuis 2013, il attire chaque année plus de 5 millions de visiteurs, dont plusieurs centaines de milliers d’alpinistes. Sa beauté naturelle, sa silhouette parfaite et ses paysages environnants en font l’un des sites les plus photogéniques et admirés du monde.
+                    </p>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<section id="recap" class="recap" style="margin-top: 50px; padding: 20px;">
+    <h2 style="text-align: center; margin-bottom: 20px;">
+        Tableau récapitulatif des sites touristiques
+    </h2>
+
+   <table style="
+        width: 80%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        font-size: 18px;
+        text-align: center;
+    ">
+        <thead>
+            <tr style="background-color: #e8f3ff;">
+                <th style="padding: 12px; border: 1px solid #ccc;">Nom du site</th>
+                <th style="padding: 12px; border: 1px solid #ccc;">Pays</th>
+                <th style="padding: 12px; border: 1px solid #ccc;">Visiteurs / jour</th>
+                <th style="padding: 12px; border: 1px solid #ccc;">Accès facile</th>
+                <th style="padding: 12px; border: 1px solid #ccc;">Beauté</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td style="padding: 12px; border: 1px solid #ccc;">Disneyland Paris</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">France</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">≈ 45 000</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">Oui</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">★★★★☆</td>
+            </tr>
+
+            <tr>
+                <td style="padding: 12px; border: 1px solid #ccc;">Statue de la Liberté</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">États-Unis</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">≈ 10 000</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">Oui</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">★★★★☆</td>
+            </tr>
+
+            <tr>
+                <td style="padding: 12px; border: 1px solid #ccc;">Mont Fuji</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">Japon</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">≈ 6 000</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">Non</td>
+                <td style="padding: 12px; border: 1px solid #ccc;">★★★★★</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact" style="margin-top: 60px; padding: 40px 20px; background-color: #f7faff;">
+    <h2 style="text-align: center; margin-bottom: 30px;">Contact</h2>
+
+    <form style="
+        width: 60%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    ">
+        <div>
+            <label for="name" style="font-size: 18px;">Nom :</label><br>
+            <input id="name" type="text" placeholder="Votre nom" style="
+                width: 100%;
+                padding: 12px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            ">
+        </div>
+		
+		<div>
+            <label for="prenom" style="font-size: 18px;">Prénom :</label><br>
+            <input id="prenom" type="prenom" placeholder="Votre prénom" style="
+                width: 100%;
+                padding: 12px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            ">
+        </div>
+		
+		<div>
+			<label for="genre" style="font-size: 18px;">Genre :</label><br>
+				<select id="genre" style="
+					width: 100%;
+					padding: 12px;
+					margin-top: 5px;
+					border-radius: 5px;
+					border: 1px solid #ccc;
+					font-size: 16px;
+			">
+					<option value="homme">Homme</option>
+					<option value="femme">Femme</option>
+				</select>
+		</div>
+
+
+        <div>
+            <label for="email" style="font-size: 18px;">Email :</label><br>
+            <input id="email" type="email" placeholder="Votre email" style="
+                width: 100%;
+                padding: 12px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            ">
+        </div>
+		
+		<div>
+            <label for="telephone" style="font-size: 18px;">Téléphone :</label><br>
+            <input id="telpehone" type="telephone" placeholder="Votre numéro de téléphone" style="
+                width: 100%;
+                padding: 12px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+            ">
+        </div>
+
+        <div>
+            <label for="message" style="font-size: 18px;">Message :</label><br>
+            <textarea id="message" placeholder="Votre message" rows="5" style="
+                width: 100%;
+                padding: 12px;
+                margin-top: 5px;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                font-size: 16px;
+                resize: vertical;
+            "></textarea>
+        </div>
+
+        <button type="submit" style="
+            padding: 12px;
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        ">Envoyer</button>
+    </form>
+</section>
+
+<footer style="
+    margin-top: 60px;
+    padding: 20px;
+    background-color: #e8f3ff;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+">
+    <p>© 2025 — VPTours — <a href="mention.html" style="color: #0077cc; text-decoration: none;">Mentions légales</a></p>
+</footer>
+</body>
+</html>
+
+
+Rajouter dans chaque pages de sites : 
+
+Les activités possibles (exemple disney avec les restaurants, disney village, cinema)
